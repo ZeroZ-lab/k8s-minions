@@ -127,7 +127,9 @@ export function EpisodeViewer({ seasonId, episode, prevHref, nextHref }: ViewerP
         {episode.images.map((image, i) => (
           <div
             key={image.fileName}
-            ref={(el) => (refs.current[i] = el)}
+            ref={(el) => {
+              refs.current[i] = el;
+            }}
             className={styles.pageItem}
           >
             <img
