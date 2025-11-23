@@ -182,7 +182,8 @@
 
 .panel img {
   width: 100%;
-  height: 320px;
+  height: auto;
+  max-height: 420px;
   display: block;
   object-fit: cover;
   background: #0c1527;
@@ -285,11 +286,42 @@
 
   .episodes {
     grid-template-columns: 1fr;
-    gap: 12px;
+    gap: 10px;
   }
 
   .gallery {
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 1fr;
     gap: 8px;
+  }
+
+   .season {
+    padding: 14px;
+    border-radius: 14px;
+  }
+
+  .seasonHeader {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+
+  .episodeCard {
+    padding: 10px;
+    gap: 10px;
+  }
+
+  .panel img {
+    max-height: 360px;
+    object-fit: contain;
+  }
+
+  .cardActions {
+    justify-content: center;
+  }
+
+  .detailLink {
+    width: 100%;
+    text-align: center;
+    padding: 10px;
   }
 }
